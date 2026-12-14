@@ -9,7 +9,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--text2);font:400 16px/1.7 NSB,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-html:not(.en) [data-l=en],html.en [data-l=bn]{display:none}
+html:not(.bn) [data-l=bn],html.bn [data-l=en]{display:none}
 a{color:var(--brand-text)}
 h1,h2,h3,b{color:var(--text)}
 h1{font-weight:700;line-height:1.25;margin:0}

@@ -1,22 +1,22 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>রোজ দোয়া · Roz Dua — কুরআন, দৈনিক দোয়া, নামাজের সময়, সাহরি-ইফতার</title>
+<title>Roz Dua · রোজ দোয়া — Quran, daily duas, prayer times, sehri & iftar</title>
 <meta name="description" content="রোজ দোয়া: বাংলা অর্থ ও তিলাওয়াতসহ পূর্ণ কুরআন, প্রতিদিনের ৪০টি দোয়া, নামাজের সময়, সাহরি-ইফতার, কিবলা, কালিমা, আল্লাহর ৯৯ নাম ও তাসবিহ। অফলাইন, বিজ্ঞাপন ও ট্র্যাকিং ছাড়া। Roz Dua: the Quran with Bangla meaning and recitation, daily duas, prayer times, sehri & iftar and qibla.">
 <meta name="theme-color" content="#7DCD85">
-<meta property="og:title" content="রোজ দোয়া · Roz Dua — কুরআন, দৈনিক দোয়া, নামাজের সময়, সাহরি-ইফতার">
+<meta property="og:title" content="Roz Dua · রোজ দোয়া — Quran, daily duas, prayer times, sehri & iftar">
 <meta property="og:description" content="রোজ দোয়া: বাংলা অর্থ ও তিলাওয়াতসহ পূর্ণ কুরআন, প্রতিদিনের ৪০টি দোয়া, নামাজের সময়, সাহরি-ইফতার, কিবলা, কালিমা, আল্লাহর ৯৯ নাম ও তাসবিহ। অফলাইন, বিজ্ঞাপন ও ট্র্যাকিং ছাড়া। Roz Dua: the Quran with Bangla meaning and recitation, daily duas, prayer times, sehri & iftar and qibla.">
 <meta property="og:image" content="img/icon.png">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 <script>
-  // Language: ?lang=en wins, then the visitor's last choice, else Bangla
+  // Language: ?lang=bn wins, then the visitor's last choice, else English
   (function () {
     var l = new URLSearchParams(location.search).get('lang');
     try { l = l || localStorage.getItem('lang'); } catch (e) {}
-    if (l === 'en') { document.documentElement.classList.add('en'); document.documentElement.lang = 'en'; }
+    if (l === 'bn') { document.documentElement.classList.add('bn'); document.documentElement.lang = 'bn'; }
   })();
 </script>
 </head>
@@ -183,14 +183,14 @@
       <a href="terms.html"><span data-l="bn">শর্তাবলি</span><span data-l="en">Terms & Conditions</span></a>
       <a href="mailto:zahidulislam.here@gmail.com">zahidulislam.here@gmail.com</a>
     </div>
-    <p class="muted">© ২০২৬ <span data-l="bn">রোজ দোয়া। দোয়া হোক রোজকার অভ্যাস।</span><span data-l="en">Roz Dua. Make dua a daily habit.</span></p>
+    <p class="muted"><span data-l="bn">© ২০২৬ রোজ দোয়া। দোয়া হোক রোজকার অভ্যাস।</span><span data-l="en">© 2026 Roz Dua. Make dua a daily habit.</span></p>
   </div>
 </footer>
 <script>
   function toggleLang() {
-    var en = document.documentElement.classList.toggle('en');
-    document.documentElement.lang = en ? 'en' : 'bn';
-    try { localStorage.setItem('lang', en ? 'en' : 'bn'); } catch (e) {}
+    var bn = document.documentElement.classList.toggle('bn');
+    document.documentElement.lang = bn ? 'bn' : 'en';
+    try { localStorage.setItem('lang', bn ? 'bn' : 'en'); } catch (e) {}
   }
 </script>
 </body>
